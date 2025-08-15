@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>TO DO LIST</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap" aria-live="polite">
+    <header>
+      <div>
+        <h1>TO DO LIST</h1>
+      </div>
+      <div class="sub" id="today"></div>
+    </header>
+
+    <div class="controls" role="region" aria-label="controls">
+      <form id="addForm" class="input" autocomplete="off">
+        <input id="taskInput" placeholder="Add a task and press Enter" aria-label="new task">
+        <button class="btn-primary" type="submit">Add</button>
+      </form>
+
+      <div class="search">
+        <input id="searchInput" placeholder="Search tasks..." aria-label="search">
+        <button id="clearCompleted" class="btn-ghost small" type="button" title="Clear completed">Clear done</button>
+        <button id="clearAll" class="btn-ghost small" type="button" title="Clear all">Clear all</button>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="counts" id="counts">0 tasks — 0 done</div>
+    </div>
+
+    <section id="list" class="list" role="list"></section>
+    <div id="empty" class="empty" hidden>No tasks yet — add something</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html> 
